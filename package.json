@@ -1,0 +1,18 @@
+{
+  "name": "student-utils",
+  "version": "1.1.0",
+  "description": "A simple student utility package for calculating CGPA and other academic values.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "cgpa",
+    "gpa",
+    "student",
+    "calculator",
+    "academic"
+  ],
+  "author": "RRkhv",
+  "license": "MIT"
+}
